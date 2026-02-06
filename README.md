@@ -1,1 +1,7 @@
-# Version.prop
+
+<Project>
+	<!-- VersionPrefix property for builds and packages -->
+	<PropertyGroup>
+		<VersionPrefix>1.0.97</VersionPrefix>
+	</PropertyGroup>
+</Project> # Version.prop
